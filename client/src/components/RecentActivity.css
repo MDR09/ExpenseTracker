@@ -1,0 +1,25 @@
+.recent-activity {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  margin-top: 30px;
+}
+.recent-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+}
+.recent-header h3 { margin:0; }
+.muted { color:#999; font-size:13px; }
+.recent-list { list-style:none; margin:0; padding:0; }
+.recent-item { display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid #f1f1f6; }
+.recent-item:last-child { border-bottom:none; }
+.ra-left { max-width:70%; }
+.ra-cat { font-weight:700; color:#667eea; }
+.ra-desc { color:#777; font-size:13px; }
+.ra-right { text-align:right; }
+.ra-amount { font-weight:700; color:#333; }
+.ra-date { color:#999; font-size:12px; }
+.empty { color:#777; padding:12px 0; }
